@@ -1,0 +1,59 @@
+@media (max-width: 1300px) {
+    nav .navbar-brand{
+        width: 65px;
+    }
+    nav .navbar-toggler {
+color: var(--bs-success);
+    }
+    header .carousel-inner .carousel-item.active .carousel-caption > *
+ {
+    margin-top: 10px;
+ }
+ .navbar-toggler:focus
+ {
+box-shadow: none;
+ }
+ nav .navbar-collapse {
+  
+    text-align: center;
+    
+ }
+ nav .navbar-collapse ul{
+  background-color: #777;
+    border-radius: 10px;
+width: 300px;
+margin: auto;
+
+ }
+
+
+ button:focus:not(:focus-visible){
+    background-color: white;
+ }
+/*  #About .item{
+    margin: 20px;
+}*/
+#Menu .nav-tabs{
+    width: max-content;
+ }
+ #Menu .tab-pane .item{
+    transform:scale(1);
+    width: 280px;
+    margin: auto;
+ }
+ .girl-col img{
+   display: none;
+ }
+ .parts{
+   margin: auto;
+}
+}
+@media (min-width: 371px) and (max-width: 1300px) {}
+
+@media (min-width: 577px) and (max-width: 1300px) {}
+
+@media (min-width: 769px) and (max-width: 1300px) {}
+
+@media (min-width: 992px) and (max-width: 1300px) {}
+
+@media (min-width: 1181px) and (max-width: 1300px) {}

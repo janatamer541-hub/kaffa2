@@ -1,0 +1,21 @@
+body{
+    font-family: "Oswald", sans-serif;
+height: 2000px;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+     font-family: "Sansita Swashed", system-ui;
+}
+header nav .nav-link span {
+    position: relative; 
+    z-index: 2;
+}
+#About,
+#Menu {
+    background-image: url(../kafa_images/images/leaves_pattern.png);
+    background-color: var(--bs-success)
+}
